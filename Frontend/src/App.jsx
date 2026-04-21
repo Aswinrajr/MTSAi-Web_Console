@@ -23,6 +23,7 @@ const App = () => {
     useEffect(() => {
         document.documentElement.setAttribute('data-theme', theme);
         localStorage.setItem('theme', theme);
+        document.body.style.backgroundColor = theme === 'dark' ? '#0B0B0F' : '#F7F8FA';
     }, [theme]);
 
     const toggleTheme = () => {
