@@ -22,18 +22,7 @@
 }
 
 @layer base {
-    :root {
-    --bg-main: #F7F8FA;
-    --bg-card: #FFFFFF;
-    --bg-sidebar: #FFFFFF;
-    --bg-hover: #F1F5F9;
-    --text-primary: #111827;
-    --text-secondary: #6B7280;
-    --border-color: #F1F5F9;
-    --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  }
-
-  [data-theme='dark'] {
+  :root {
     --bg-main: #0B0B0F;
     --bg-card: #15151E;
     --bg-sidebar: #15151E;
@@ -42,6 +31,17 @@
     --text-secondary: #9CA3AF;
     --border-color: #1F1F29;
     --card-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  }
+
+  [data-theme='light'] {
+    --bg-main: #F7F8FA;
+    --bg-card: #FFFFFF;
+    --bg-sidebar: #FFFFFF;
+    --bg-hover: #F1F5F9;
+    --text-primary: #111827;
+    --text-secondary: #6B7280;
+    --border-color: #F1F5F9;
+    --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   }
 
   body {
@@ -70,13 +70,13 @@
   }
 
   .sidebar-link.active {
-    background-color: #F3F4F6;
+    background-color: #1F1F29;
     color: var(--text-primary);
     @apply font-bold;
   }
 
-  [data-theme='dark'] .sidebar-link.active {
-    background-color: #1F1F29;
+  [data-theme='light'] .sidebar-link.active {
+    background-color: #F3F4F6;
   }
 
   .hover-row:hover {
@@ -110,10 +110,10 @@
     background: transparent;
   }
   ::-webkit-scrollbar-thumb {
-    @apply bg-slate-200 rounded-full;
+    @apply bg-slate-800 rounded-full;
   }
-  [data-theme='dark'] ::-webkit-scrollbar-thumb {
-    @apply bg-slate-800;
+  [data-theme='light'] ::-webkit-scrollbar-thumb {
+    @apply bg-slate-200;
   }
 
   .modal-cancel-btn {
