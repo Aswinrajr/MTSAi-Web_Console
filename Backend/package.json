@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "name": "mtsai-web_console",
+  "version": "1.0.0",
+  "description": "Web console for managing and reviewing commuter reward transactions, allowing support teams to view status, track history, and resolve issues.",
+  "main": "server.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "author": "Aswinraj R",
+  "license": "ISC"
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "ticketId": "TKT-1001",
+    "rewardId": "REW-5001",
+    "commuterName": "Arjun Nair",
+    "mobile": "9876543210",
+    "city": "Indiranagar, Bengaluru",
+    "rewardAmount": 50,
+    "rewardType": "Helmet Compliance Streak",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "ANPR Validation: Helmet Detected",
+        "timestamp": "2026-04-18T08:45:00Z",
+        "actor": "System"
+      },
+      {
+        "event": "Reward Created",
+        "timestamp": "2026-04-18T09:00:00Z",
+        "actor": "System"
+      },
+      {
+        "event": "Transaction Failed",
+        "timestamp": "2026-04-18T10:30:00Z",
+        "actor": "Bank Gateway",
+        "reason": "Timeout"
+      },
+      {
+        "event": "Manual Retry initiated",
+        "timestamp": "2026-04-21T05:27:35.026Z",
+        "actor": "Support Admin",
+        "details": "Status reset from Failed to Pending"
+      },
+      {
+        "event": "Note Added",
+        "timestamp": "2026-04-21T16:57:07.736Z",
+        "actor": "Admin"
+      }
+    ],
+    "notes": [
+      {
+        "content": "Markingg for test",
+        "timestamp": "2026-04-21T16:57:07.736Z",
+        "author": "Admin"
+      }
+    ]
+  },
+  {
+    "ticketId": "TKT-1002",
+    "rewardId": "REW-5002",
+    "commuterName": "Siddharth Rao",
+    "mobile": "8123456789",
+    "city": "Koramangala, Bengaluru",
+    "rewardAmount": 100,
+    "rewardType": "No Signal Jump Reward",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Signal Compliance Verified",
+        "timestamp": "2026-04-17T14:00:00Z",
+        "actor": "System"
+      },
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-17T16:45:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1003",
+    "rewardId": "REW-5003",
+    "commuterName": "Aditi Krishnan",
+    "mobile": "7019283746",
+    "city": "HSR Layout, Bengaluru",
+    "rewardAmount": 150,
+    "rewardType": "Lane Discipline Bonus",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Reward Created (AI Camera #42)",
+        "timestamp": "2026-04-19T08:15:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1004",
+    "rewardId": "REW-5004",
+    "commuterName": "Rahul Menon",
+    "mobile": "9447012345",
+    "city": "Whitefield, Bengaluru",
+    "rewardAmount": 250,
+    "rewardType": "Safe Rider Milestone",
+    "status": "Under Review",
+    "history": [
+      {
+        "event": "Compliance Verified: 30-Day Streak",
+        "timestamp": "2026-04-15T11:00:00Z",
+        "actor": "System"
+      },
+      {
+        "event": "Flagged",
+        "timestamp": "2026-04-21T11:38:36.152Z",
+        "actor": "Admin"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1005",
+    "rewardId": "REW-5005",
+    "commuterName": "Priyanka Reddy",
+    "mobile": "9845098765",
+    "city": "Electronic City, Bengaluru",
+    "rewardAmount": 75,
+    "rewardType": "Seatbelt Compliance",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-19T10:05:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1006",
+    "rewardId": "REW-5006",
+    "commuterName": "Vishnu Prasad",
+    "mobile": "8086123456",
+    "city": "Banashankari, Bengaluru",
+    "rewardAmount": 100,
+    "rewardType": "Pedestrian Safety Bonus",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Manual Retry initiated",
+        "timestamp": "2026-04-21T05:57:53.043Z",
+        "actor": "Support Admin",
+        "details": "Status reset from Under Review to Pending"
+      }
+    ],
+    "notes": [
+      {
+        "content": "Verification complete. Flag cleared by support admin.",
+        "timestamp": "2026-04-21T05:54:39.405Z",
+        "author": "Support Admin"
+      }
+    ]
+  },
+  {
+    "ticketId": "TKT-1007",
+    "rewardId": "REW-5007",
+    "commuterName": "Ananya Hegde",
+    "mobile": "7259112233",
+    "city": "Malleshwaram, Bengaluru",
+    "rewardAmount": 150,
+    "rewardType": "Green Commute Hero",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Transaction Failed",
+        "timestamp": "2026-04-18T15:45:00Z",
+        "actor": "Bank Gateway",
+        "reason": "Account Inactive"
+      },
+      {
+        "event": "Manual Retry",
+        "timestamp": "2026-04-21T14:44:13.182Z",
+        "actor": "Admin",
+        "details": "From Failed to Pending"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1008",
+    "rewardId": "REW-5008",
+    "commuterName": "Karthik Rajan",
+    "mobile": "9900112233",
+    "city": "Jayanagar, Bengaluru",
+    "rewardAmount": 200,
+    "rewardType": "Speed Limit Adherence",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-18T18:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1009",
+    "rewardId": "REW-5009",
+    "commuterName": "Sneha Iyer",
+    "mobile": "9123456780",
+    "city": "Malleswaram, Bengaluru",
+    "rewardAmount": 75,
+    "rewardType": "Weekly Perfect Record",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Reward Created",
+        "timestamp": "2026-04-20T09:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1010",
+    "rewardId": "REW-5100",
+    "commuterName": "Gautam Das",
+    "mobile": "8884442221",
+    "city": "BTM Layout, Bengaluru",
+    "rewardAmount": 100,
+    "rewardType": "No Signal Jump Reward",
+    "status": "Failed",
+    "history": [
+      {
+        "event": "Transaction Failed",
+        "timestamp": "2026-04-17T13:30:00Z",
+        "actor": "Bank Gateway",
+        "reason": "Daily Limit Exceeded"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1011",
+    "rewardId": "REW-5111",
+    "commuterName": "Meera Pillai",
+    "mobile": "9446011223",
+    "city": "Hebbal, Bengaluru",
+    "rewardAmount": 250,
+    "rewardType": "Safe Driver Award",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-16T14:20:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1012",
+    "rewardId": "REW-5112",
+    "commuterName": "Abhishek Kumar",
+    "mobile": "9745123456",
+    "city": "Vijayanagar, Bengaluru",
+    "rewardAmount": 50,
+    "rewardType": "Signal Compliance",
+    "status": "Failed",
+    "history": [
+      {
+        "event": "Transaction Failed",
+        "timestamp": "2026-04-19T12:15:00Z",
+        "actor": "Bank Gateway",
+        "reason": "Network Error"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1013",
+    "rewardId": "REW-5113",
+    "commuterName": "Sushmitha S",
+    "mobile": "8129876543",
+    "city": "Rajajinagar, Bengaluru",
+    "rewardAmount": 50,
+    "rewardType": "Helmet Compliance",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-20T10:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1014",
+    "rewardId": "REW-5114",
+    "commuterName": "Varun Teja",
+    "mobile": "7032112233",
+    "city": "Marathahalli, Bengaluru",
+    "rewardAmount": 100,
+    "rewardType": "Safe Junction Crossing",
+    "status": "Under Review",
+    "history": [
+      {
+        "event": "Reward Created",
+        "timestamp": "2026-04-20T11:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1015",
+    "rewardId": "REW-5115",
+    "commuterName": "Deepika V",
+    "mobile": "9633114455",
+    "city": "Frazer Town, Bengaluru",
+    "rewardAmount": 50,
+    "rewardType": "Compliance Bonus",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Manual Retry",
+        "timestamp": "2026-04-21T11:51:39.396Z",
+        "actor": "Admin",
+        "details": "From Failed to Pending"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1016",
+    "rewardId": "REW-5116",
+    "commuterName": "Manoj Abraham",
+    "mobile": "9847121212",
+    "city": "Koramangala, Bengaluru",
+    "rewardAmount": 150,
+    "rewardType": "Peak Hour Compliance",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-19T17:30:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1017",
+    "rewardId": "REW-5117",
+    "commuterName": "Keerthi Suresh",
+    "mobile": "9945667788",
+    "city": "Yeshwantpur, Bengaluru",
+    "rewardAmount": 50,
+    "rewardType": "First Compliance Trip",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Reward Created",
+        "timestamp": "2026-04-20T13:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1018",
+    "rewardId": "REW-5118",
+    "commuterName": "Rohan Mathew",
+    "mobile": "9895001122",
+    "city": "Indiranagar, Bengaluru",
+    "rewardAmount": 100,
+    "rewardType": "Lane Adherence",
+    "status": "Failed",
+    "history": [
+      {
+        "event": "Transaction Failed",
+        "timestamp": "2026-04-18T11:00:00Z",
+        "actor": "Bank Gateway",
+        "reason": "UPI Limit"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1019",
+    "rewardId": "REW-5119",
+    "commuterName": "Anjali Devi",
+    "mobile": "8123445566",
+    "city": "Sadashivnagar, Bengaluru",
+    "rewardAmount": 50,
+    "rewardType": "Safety Reward",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-20T14:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1020",
+    "rewardId": "REW-5120",
+    "commuterName": "Sanjay Bhat",
+    "mobile": "7349112233",
+    "city": "Whitefield, Bengaluru",
+    "rewardAmount": 500,
+    "rewardType": "Founder Rider Reward",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "Reward Created",
+        "timestamp": "2026-04-20T15:00:00Z",
+        "actor": "System"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1021",
+    "rewardId": "REW-5121",
+    "commuterName": "Isha Ambani",
+    "mobile": "9000100010",
+    "city": "Cunningham Road, Bengaluru",
+    "rewardAmount": 1000,
+    "rewardType": "VIP Safety Award",
+    "status": "Settled",
+    "history": [
+      {
+        "event": "Funds Disbursed",
+        "timestamp": "2026-04-20T18:00:00Z",
+        "actor": "Executive Override"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1022",
+    "rewardId": "REW-5122",
+    "commuterName": "Raghav Juyal",
+    "mobile": "8881119992",
+    "city": "Sarjapur, Bengaluru",
+    "rewardAmount": 100,
+    "rewardType": "Highway Safety Reward",
+    "status": "Pending",
+    "history": [
+      {
+        "event": "ANPR Validation: Lane Discipline OK",
+        "timestamp": "2026-04-21T08:00:00Z",
+        "actor": "System"
+      },
+      {
+        "event": "Reward Created: Highway Safety Bonus",
+        "timestamp": "2026-04-21T08:15:00Z",
+        "actor": "System"
+      },
+      {
+        "event": "Transaction Failed",
+        "timestamp": "2026-04-21T10:00:00Z",
+        "actor": "Bank Gateway",
+        "reason": "Account Closed"
+      },
+      {
+        "event": "Note Added",
+        "timestamp": "2026-04-21T15:21:30.930Z",
+        "actor": "Admin"
+      },
+      {
+        "event": "Manual Retry",
+        "timestamp": "2026-04-21T15:21:52.889Z",
+        "actor": "Admin",
+        "details": "From Failed to Pending"
+      }
+    ],
+    "notes": [
+      {
+        "content": "chceking the note",
+        "timestamp": "2026-04-21T15:21:30.930Z",
+        "author": "Admin"
+      }
+    ]
+  }
+]
