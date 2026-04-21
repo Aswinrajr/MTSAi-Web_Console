@@ -4,7 +4,7 @@ import axios from 'axios';
 const API_BASE_URL = import.meta.env.VITE_API_URL 
 
 const apiClient = axios.create({
-    baseURL: `${API_BASE_URL}/rewards`,
+    baseURL: `${API_BASE_URL}/api/rewards`,
     headers: {
         'Content-Type': 'application/json',
     },
